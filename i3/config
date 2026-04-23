@@ -24,7 +24,7 @@ bindsym $mod+o exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK@ -10% &&
 
 bindsym $mod+w exec --no-startup-id xrandr --output eDP-0 --mode 1280x720 --rate 60
 bindsym $mod+s exec --no-startup-id xrandr --output eDP-1 --mode 1280x720 --rate 60
-bindsym $mod+w exec --no-startup-id xrandr --output DP-2 --mode 1280x720 --rate 60
+bindsym $mod+x exec --no-startup-id xrandr --output DP-2 --mode 1280x720 --rate 60
 
 bindsym $mod+Return exec alacritty
 bindsym $mod+d exec "rofi -modi drun,run -show drun"
